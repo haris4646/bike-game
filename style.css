@@ -1,0 +1,112 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(to bottom, #1e3c72, #2a5298);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.game-container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 32px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.instructions {
+    color: #555;
+    margin-bottom: 15px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Canvas styling */
+#gameCanvas {
+    border: 4px solid #2c3e50;
+    background: #87CEEB;
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
+/* Game over overlay */
+.game-over {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.95);
+    color: white;
+    padding: 50px 60px;
+    border-radius: 15px;
+    text-align: center;
+    min-width: 350px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+}
+
+.game-over h2 {
+    margin-bottom: 25px;
+    font-size: 36px;
+    color: #ff6b6b;
+}
+
+.game-over p {
+    margin-bottom: 25px;
+    font-size: 22px;
+    color: #ddd;
+}
+
+#finalScore {
+    color: #ffd93d;
+    font-weight: bold;
+    font-size: 28px;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Restart button */
+#restartBtn {
+    background: linear-gradient(to right, #56ab2f, #a8e063);
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#restartBtn:hover {
+    background: linear-gradient(to right, #a8e063, #56ab2f);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+#restartBtn:active {
+    transform: translateY(0);
+}
+
+/* Hidden class */
+.hidden {
+    display: none;
+}
